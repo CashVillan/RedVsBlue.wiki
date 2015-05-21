@@ -1,4 +1,4 @@
-![](http://vignette2.wikia.nocookie.net/rvb/images/4/4b/RvB_logo_cropped_original.png/revision/latest?cb=20120620224629)
+![](http://i.imgur.com/wzsbsYt.png)
 # **RedVsBlue - Minecraft TDM Arenas**
 RedVsBlue is a plugin for Bukkit that adds PVP arenas and the team deathmatch gamemode to Minecraft servers.
 
